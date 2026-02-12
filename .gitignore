@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Tooling
+node_modules/
+dist/
+coverage/
+
+# Local environment
+.env
+.env.*

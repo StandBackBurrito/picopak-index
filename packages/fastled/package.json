@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "name": "fastled",
+  "display_name": "FastLED",
+  "description": "Fast LED control library for addressable LEDs on RP2040/RP2350",
+  "homepage": "https://github.com/FastLED/FastLED",
+  "owners": [
+    "StandBackBurrito"
+  ],
+  "latest_stable": "3.10.3",
+  "latest_prerelease": null,
+  "versions": {
+    "3.10.3": {
+      "channel": "stable",
+      "metadata": "packages/fastled/versions/3.10.3.json",
+      "artifact": "packages/fastled/artifacts/fastled-3.10.3.picopak",
+      "sha256": "b8c5075b131bed24270253024631e0aac1679bfe997c879007b94b3a92f3ef47"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-02-12T21:43:00Z",
+  "packages": {
+    "fastled": {
+      "display_name": "FastLED",
+      "description": "Fast LED control library for addressable LEDs on RP2040/RP2350",
+      "latest_stable": "3.10.3",
+      "latest_prerelease": null,
+      "platforms": [
+        "rp2040",
+        "rp2350"
+      ],
+      "package_metadata": "packages/fastled/package.json"
+    }
+  }
+}

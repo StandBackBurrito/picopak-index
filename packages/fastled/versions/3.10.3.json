@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "name": "fastled",
+  "display_name": "FastLED",
+  "version": "3.10.3",
+  "channel": "stable",
+  "published_at": "2026-02-12T21:43:00Z",
+  "platform_variants": {
+    "rp2040": {
+      "cmake_module": "cmake/FastLED.cmake",
+      "include_root": "include",
+      "manifest_key": "rp2040"
+    },
+    "rp2350": {
+      "cmake_module": "cmake/FastLED.cmake",
+      "include_root": "include",
+      "manifest_key": "rp2350"
+    }
+  },
+  "package_format": "picopak-2",
+  "artifact": "packages/fastled/artifacts/fastled-3.10.3.picopak",
+  "sha256": "b8c5075b131bed24270253024631e0aac1679bfe997c879007b94b3a92f3ef47",
+  "size_bytes": 4222630,
+  "dependencies": {
+    "pico_sdk_libraries": [
+      "pico_stdlib",
+      "hardware_pio",
+      "hardware_dma",
+      "hardware_spi"
+    ],
+    "packages": {}
+  }
+}

@@ -1,0 +1,8 @@
+* text=auto
+
+*.zip binary
+*.tar binary
+*.gz binary
+*.tgz binary
+*.7z binary
+*.picopak binary
